@@ -1,1 +1,1 @@
-Welcome to the uwbsnarf wiki!
+[Hardware Notes](Hardware-Notes)
